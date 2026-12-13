@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidad — VENTUX GYM ACCESO</title>
+<meta name="description" content="Qué datos trata VENTUX GYM ACCESO, cómo usa el acceso a Google Drive y cómo revocarlo.">
+<style>
+  :root{
+    --fondo:#0b0f16; --panel:#111825; --borde:#1f2a3a;
+    --texto:#e8edf5; --suave:#9aa7bd; --verde:#22c55e; --aviso:#f59e0b;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--fondo); color:var(--texto);
+    font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  .envoltura{max-width:760px; margin:0 auto; padding:44px 20px 72px}
+  .volver{color:var(--suave); text-decoration:none; font-size:14px}
+  h1{font-size:28px; margin:22px 0 4px}
+  .fecha{color:var(--suave); font-size:14px; margin:0 0 28px}
+  h2{font-size:19px; margin:34px 0 12px; padding-bottom:8px; border-bottom:1px solid var(--borde)}
+  p{margin:0 0 14px}
+  ul{margin:0 0 14px; padding-left:20px}
+  li{margin-bottom:9px}
+  a{color:var(--verde)}
+  code{
+    background:var(--panel); border:1px solid var(--borde); border-radius:4px;
+    padding:1px 6px; font-size:14px; font-family:ui-monospace,Consolas,monospace;
+  }
+  .destacado{
+    background:var(--panel); border:1px solid var(--borde);
+    border-left:3px solid var(--verde); border-radius:8px; padding:16px 18px; margin:18px 0;
+  }
+  .destacado p:last-child{margin-bottom:0}
+  .pie{
+    margin-top:48px; padding-top:20px; border-top:1px solid var(--borde);
+    color:var(--suave); font-size:14px;
+  }
+</style>
+</head>
+<body>
+<div class="envoltura">
+
+  <a class="volver" href="index.html">&larr; VENTUX GYM ACCESO</a>
+  <h1>Política de Privacidad</h1>
+  <p class="fecha">Última actualización: 13 de septiembre de 2026</p>
+
+  <p>
+    VENTUX GYM ACCESO es un programa de escritorio desarrollado por <strong>VENTUX SAS</strong> (Uruguay)
+    para la administración de gimnasios. Esta política explica qué datos trata el programa, qué
+    hace exactamente con el acceso a Google Drive y cómo retirar ese acceso.
+  </p>
+
+  <div class="destacado">
+    <p>
+      <strong>Lo esencial:</strong> VENTUX GYM ACCESO no envía datos a VENTUX SAS. No tenemos servidores
+      que reciban información del gimnasio, no recopilamos estadísticas de uso y no vemos, ni
+      podemos ver, el contenido de la copia de seguridad que el comerciante guarda en su Google
+      Drive.
+    </p>
+  </div>
+
+  <h2>1. Quién trata los datos</h2>
+  <p>
+    Los datos del gimnasio —socios, cobros, accesos— los trata <strong>el propio comerciante</strong>
+    en su computadora. VENTUX SAS provee el programa; no actúa como destinatario de esos datos ni
+    los aloja.
+  </p>
+  <p>Contacto: <a href="mailto:ventuxapp@gmail.com">ventuxapp@gmail.com</a> · 092 536 460</p>
+
+  <h2>2. Qué datos guarda el programa, y dónde</h2>
+  <p>
+    Todo se guarda en archivos dentro de la carpeta del programa, en el disco de la computadora del
+    gimnasio:
+  </p>
+  <ul>
+    <li>Datos de los socios: nombre, documento, teléfono, correo, fecha de nacimiento y foto, si el comercio decide registrarla.</li>
+    <li>Membresías, cobros, ventas del punto de venta y cierres de caja.</li>
+    <li>Registro de entradas y salidas por la puerta, con su fecha y hora.</li>
+    <li>Las cuentas de las personas que usan el programa en el mostrador.</li>
+  </ul>
+  <p>
+    El programa funciona sin conexión a internet. Nada de lo anterior sale de esa computadora salvo
+    que el comerciante active el respaldo en Google Drive, descrito abajo.
+  </p>
+
+  <h2>3. El acceso a Google Drive</h2>
+  <p>
+    El respaldo en Google Drive es <strong>opcional</strong> y lo activa el comerciante desde la
+    configuración del programa, autorizando <em>su propia</em> cuenta de Google.
+  </p>
+  <p>VENTUX GYM ACCESO solicita un único permiso:</p>
+  <ul>
+    <li>
+      <code>https://www.googleapis.com/auth/drive.file</code> — acceso, exclusivamente, a los
+      archivos que la propia aplicación crea.
+    </li>
+  </ul>
+  <div class="destacado">
+    <p>
+      Ese permiso <strong>no da acceso al resto del Google Drive del usuario</strong>. VENTUX GYM ACCESO no
+      puede leer, listar, modificar ni eliminar documentos, fotos o carpetas que no haya creado él
+      mismo. Se eligió a propósito el permiso más estrecho que permite hacer la copia.
+    </p>
+  </div>
+  <p>Con ese permiso, y solo con él, el programa:</p>
+  <ul>
+    <li>Crea una carpeta llamada <code>VENTUX_GYM_BACKUP</code> en el Drive del comerciante (si el gimnasio ya respaldaba desde una versión anterior, sigue usando la suya, <code>NEXUS_GYM_BACKUP</code>).</li>
+    <li>Sube allí una copia de la base de datos del gimnasio, las fotos de los socios y los comprobantes en PDF.</li>
+    <li>Vuelve a descargar esos mismos archivos si el comerciante pide restaurar la copia.</li>
+  </ul>
+  <p>
+    La subida ocurre entre la computadora del gimnasio y Google, directamente. <strong>No pasa por
+    ningún servidor de VENTUX SAS</strong>, porque no existe tal servidor.
+  </p>
+
+  <h2>4. Uso limitado de los datos de Google</h2>
+  <p>
+    El uso que VENTUX GYM ACCESO hace de la información recibida de las API de Google se ajusta a la
+    <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Política
+    de Datos de Usuario de los Servicios de API de Google</a>, incluidos sus requisitos de Uso
+    Limitado. En concreto, los datos obtenidos mediante esas API:
+  </p>
+  <ul>
+    <li>Se usan únicamente para respaldar y restaurar la información del propio gimnasio.</li>
+    <li>No se transfieren a terceros, salvo lo estrictamente necesario para prestar esa función, por exigencia legal o con consentimiento expreso del usuario.</li>
+    <li>No se usan para publicidad, ni para elaborar perfiles, ni se venden.</li>
+    <li>No son leídos por personas, salvo autorización expresa del usuario, por motivos de seguridad o cuando la ley lo exija.</li>
+  </ul>
+
+  <h2>5. Credenciales y sesión de Google</h2>
+  <p>
+    Al autorizar, Google entrega al programa unas credenciales que le permiten seguir subiendo la
+    copia sin volver a pedir permiso cada vez. Esas credenciales se guardan
+    <strong>en la computadora del gimnasio</strong>, dentro de la configuración del programa, y no
+    se comparten con nadie. La contraseña de la cuenta de Google nunca es vista ni almacenada por
+    VENTUX GYM ACCESO: la introduce el usuario en la pantalla de Google.
+  </p>
+
+  <h2>6. Cómo retirar el acceso</h2>
+  <p>El comerciante puede revocarlo en cualquier momento, por dos caminos:</p>
+  <ul>
+    <li>Desde el propio programa: <em>Configuración → Nube → Desvincular</em>.</li>
+    <li>
+      Desde su cuenta de Google, en
+      <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>,
+      retirando el acceso a VENTUX GYM ACCESO.
+    </li>
+  </ul>
+  <p>
+    Al retirarlo, el programa deja de subir copias. Los archivos ya subidos siguen siendo del
+    comerciante, en su Drive, y puede conservarlos o borrarlos como cualquier otro archivo suyo.
+  </p>
+
+  <h2>7. Menores y datos sensibles</h2>
+  <p>
+    VENTUX GYM ACCESO no está dirigido a menores ni recoge datos por su cuenta: la información de los socios
+    la introduce el gimnasio, que es responsable de tratarla conforme a la normativa aplicable —en
+    Uruguay, la Ley 18.331 de Protección de Datos Personales—. El programa no solicita ni almacena
+    datos de salud, financieros ni biométricos.
+  </p>
+
+  <h2>8. Cambios en esta política</h2>
+  <p>
+    Si cambia, se publicará en esta misma dirección con una fecha de actualización nueva.
+  </p>
+
+  <div class="pie">
+    <p>
+      VENTUX SAS — Uruguay · <a href="mailto:ventuxapp@gmail.com">ventuxapp@gmail.com</a> · 092 536 460<br>
+      <a href="index.html">Inicio</a> · <a href="terminos.html">Condiciones del Servicio</a>
+    </p>
+  </div>
+
+</div>
+</body>
+</html>
